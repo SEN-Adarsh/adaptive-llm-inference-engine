@@ -44,11 +44,19 @@ def load(role="target", real=False, device="cpu"):
 
 def attention(q, k, v, start):
     query_pos = torch.arange(q.shape[0], device=q.device) + start
-    mask = torch.arange(k.shape[0], device=q.device)[None, :] <= query_pos[:, None]
     groups = q.shape[1] // k.shape[1]
-    return F.scaled_dot_product_attention(
-        q.transpose(0, 1), k.repeat_interleave(groups, 1).transpose(0, 1),
-        v.repeat_interleave(groups, 1).transpose(0, 1), attn_mask=mask).transpose(0, 1)
+    query = q.transpose(0, 1)
+    keys = k.repeat_interleave(groups, 1).transpose(0, 1)
+    values = v.repeat_interleave(groups, 1).transpose(0, 1)
+    scores = torch.matmul(query, keys.transpose(1, 2)) * (q.shape[-1] ** -0.5)
+    key_pos = torch.arange(k.shape[0], device=q.device)
+    scores = scores.masked_fill(
+        key_pos[None, None, :] > query_pos[None, :, None], torch.finfo(scores.dtype).min
+    )
+    # Match the checkpoint's eager attention: softmax accumulates in FP32,
+    # then probabilities are rounded to the model dtype before multiplying V.
+    probs = torch.softmax(scores, dim=-1, dtype=torch.float32).to(query.dtype)
+    return torch.matmul(probs, values).transpose(0, 1)
 
 
 class Contiguous:
