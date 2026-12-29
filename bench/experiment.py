@@ -80,9 +80,10 @@ async def experiment(args):
     if args.real:
         config["driver"] = subprocess.check_output(["nvidia-smi","--query-gpu=driver_version",
                                                    "--format=csv,noheader"],text=True).strip()
-    head = subprocess.run(["git","rev-parse","--verify","HEAD"], capture_output=True, text=True)
+    head = subprocess.run(["git", "rev-parse", "--verify", "HEAD"], capture_output=True, text=True)
     config["commit"] = head.stdout.strip() or None
-    config["dirty"] = bool(subprocess.check_output(["git","status","--porcelain"]).strip())
+    status = subprocess.run(["git", "status", "--porcelain"], capture_output=True, text=True)
+    config["dirty"] = bool(status.stdout.strip()) if status.returncode == 0 else None
     scores, logs = {}, []
     dev = trace(17, "dev", args.rate, args.count, not args.real)
     for k in (0,1,2,4):

@@ -22,12 +22,15 @@ def _attention(Q, K, V, TABLE, OUT, past, groups: tl.constexpr, H: tl.constexpr,
         addr = ((block * PAGE + pos % PAGE) * KV + head // groups) * D
         key = tl.load(K + addr[:, None] + dims[None, :], mask=mask[:, None], other=0)
         val = tl.load(V + addr[:, None] + dims[None, :], mask=mask[:, None], other=0)
-        scores = tl.sum(query[None, :].to(tl.float32) * key, 1) * (D ** -0.5)
+        # Match the eager reference's model-dtype matmul and scale rounding.
+        scores = (tl.sum(query[None, :].to(tl.float32) * key.to(tl.float32), 1)
+                  .to(query.dtype).to(tl.float32) * (D ** -0.5))
+        scores = scores.to(query.dtype).to(tl.float32)
         scores = tl.where(mask, scores, -float("inf"))
         new_max = tl.maximum(maximum, tl.max(scores, 0))
         correction = tl.exp(maximum - new_max)
-        weights = tl.exp(scores - new_max)
-        acc = acc * correction + tl.sum(weights[:, None] * val, 0)
+        weights = tl.exp(scores - new_max).to(query.dtype).to(tl.float32)
+        acc = acc * correction + tl.sum(weights[:, None] * val.to(tl.float32), 0)
         denom = denom * correction + tl.sum(weights, 0)
         maximum = new_max
     tl.store(OUT + (row * H + head) * D + dims, acc / denom)
