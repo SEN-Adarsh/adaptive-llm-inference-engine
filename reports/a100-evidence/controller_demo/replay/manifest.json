@@ -1,0 +1,33 @@
+{
+  "config": {
+    "real": false,
+    "ttft": 0.5,
+    "gap": 0.15,
+    "drain": 30,
+    "seed": 73,
+    "policy": "illustrative",
+    "server": [
+      "/content/inference-298e518/.venv/bin/python",
+      "-m",
+      "adaptive_engine.server",
+      "--port",
+      "44295",
+      "--log",
+      "runs/controller_demo/replay/scheduler.jsonl",
+      "--active",
+      "4",
+      "--policy",
+      "runs/controller_demo/illustrative-policy.json"
+    ],
+    "warmup": "Warmup., 2 tokens"
+  },
+  "origin": 1798559519.4473064,
+  "python": "3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "command": [
+    "/content/inference-298e518/bench/demo.py",
+    "--out",
+    "runs/controller_demo"
+  ],
+  "trace_sha256": "76436f15fae016b5c78cdf229dd1fd6985b3fe39498cbafcb57471084752bc19"
+}

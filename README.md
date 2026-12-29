@@ -13,9 +13,11 @@ The tiny CPU fixture is for correctness and integration. GPU performance results
 
 ## Setup
 
-Windows CPU development:
+Python 3.12 CPU setup:
 
 ```powershell
+python -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
 .venv\Scripts\python.exe -m pytest -q
 .venv\Scripts\python.exe -m adaptive_engine.server
 ```
@@ -26,7 +28,22 @@ Run a short replay in another terminal:
 .venv\Scripts\python.exe -m bench.replay --count 24 --rate 15 --out runs/demo
 ```
 
-On Linux with a CUDA-enabled PyTorch and Triton environment, run preflight and serve the real target with `--real --device cuda`. See `bench/experiment.py` and `bench/vllm_compare.py` for the paired benchmark workflow. Reports must identify the actual device and model revisions.
+On Linux with a CUDA-enabled PyTorch environment, install `requirements-gpu.txt` to add Triton. Then run preflight, real-weight parity validation, and the held-out matrix:
+
+```bash
+python -m bench.preflight --out runs/gpu_preflight.json
+python -m bench.validate_gpu --kernel --out runs/real-validation.json --max-relative-l2 0.13
+MPLBACKEND=Agg python -m bench.experiment --real --kernel --loads 8 15 --seeds 41 53 67 --count 20 --out runs/a100-matrix
+MPLBACKEND=Agg python -m bench.report runs/a100-matrix
+```
+
+The report archives the exact source, configuration, arrivals, client deliveries, scheduler observations, and figures. `requirements-vllm.txt` is for a separate Linux environment because vLLM resolves its own compatible PyTorch build. Compare that service against the custom study with:
+
+```bash
+python -m bench.vllm_compare runs/a100-matrix --binary /path/to/vllm-env/bin/vllm --dtype bfloat16 --memory 0.85
+```
+
+The checked-in [A100 study](reports/a100-validation.md) and its raw evidence are a completed research result. Exact token parity against the cached Transformers oracle remains a known limitation, and the measured custom engine does not match vLLM throughput on the tested traces.
 
 See [A100 validation results](reports/a100-validation.md) for the completed GPU study, including parity limits, kernel and cache measurements, held-out policy goodput, and the tuned vLLM comparison.
 

@@ -1,0 +1,194 @@
+[
+  {
+    "run": "heldout-41-15-target-target",
+    "matched_run": "heldout-41-15-target",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 20
+    },
+    "met": 20,
+    "seconds": 1.7255897200002437,
+    "goodput": 11.590240581635578,
+    "classes": {
+      "short": {
+        "arrivals": 12,
+        "met": 12,
+        "p50_ttft_s": 0.016366087999813317,
+        "p50_latency_s": 0.373297055999501
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 5,
+        "p50_ttft_s": 0.01856649399996968,
+        "p50_latency_s": 0.37860698900021816
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 3,
+        "p50_ttft_s": 0.05281231599929015,
+        "p50_latency_s": 0.7179045450002377
+      }
+    },
+    "output_tokens_per_s": 853.0417068083786
+  },
+  {
+    "run": "heldout-41-8-target-target",
+    "matched_run": "heldout-41-8-target",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 20
+    },
+    "met": 20,
+    "seconds": 2.9293320840006345,
+    "goodput": 6.827494946454036,
+    "classes": {
+      "short": {
+        "arrivals": 12,
+        "met": 12,
+        "p50_ttft_s": 0.015181854999354982,
+        "p50_latency_s": 0.3410453940005027
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 5,
+        "p50_ttft_s": 0.02055260100041778,
+        "p50_latency_s": 0.3427096570003414
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 3,
+        "p50_ttft_s": 0.042491125999731594,
+        "p50_latency_s": 0.7038666429998557
+      }
+    },
+    "output_tokens_per_s": 502.503628059017
+  },
+  {
+    "run": "heldout-53-15-target-target",
+    "matched_run": "heldout-53-15-target",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 20
+    },
+    "met": 20,
+    "seconds": 1.8386934339996515,
+    "goodput": 10.877289073956518,
+    "classes": {
+      "prefix": {
+        "arrivals": 3,
+        "met": 3,
+        "p50_ttft_s": 0.016605222999714897,
+        "p50_latency_s": 0.36240621199976886
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 3,
+        "p50_ttft_s": 0.036505872999441635,
+        "p50_latency_s": 0.689022014999864
+      },
+      "short": {
+        "arrivals": 14,
+        "met": 14,
+        "p50_ttft_s": 0.01597492700057046,
+        "p50_latency_s": 0.3558035309997649
+      }
+    },
+    "output_tokens_per_s": 800.5684758431997
+  },
+  {
+    "run": "heldout-53-8-target-target",
+    "matched_run": "heldout-53-8-target",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 20
+    },
+    "met": 20,
+    "seconds": 3.018647869999768,
+    "goodput": 6.625482951743404,
+    "classes": {
+      "prefix": {
+        "arrivals": 3,
+        "met": 3,
+        "p50_ttft_s": 0.019557373999305128,
+        "p50_latency_s": 0.3606055340005696
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 3,
+        "p50_ttft_s": 0.03827332200035016,
+        "p50_latency_s": 0.6943822869998257
+      },
+      "short": {
+        "arrivals": 14,
+        "met": 14,
+        "p50_ttft_s": 0.016109666999909678,
+        "p50_latency_s": 0.35491710899987083
+      }
+    },
+    "output_tokens_per_s": 487.6355452483145
+  },
+  {
+    "run": "heldout-67-15-target-target",
+    "matched_run": "heldout-67-15-target",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 20
+    },
+    "met": 20,
+    "seconds": 1.5189006139999037,
+    "goodput": 13.167418470739566,
+    "classes": {
+      "short": {
+        "arrivals": 13,
+        "met": 13,
+        "p50_ttft_s": 0.016345498000191583,
+        "p50_latency_s": 0.36253105600007984
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 5,
+        "p50_ttft_s": 0.017286915000113368,
+        "p50_latency_s": 0.37171679099992616
+      },
+      "long": {
+        "arrivals": 2,
+        "met": 2,
+        "p50_ttft_s": 0.03816517300037958,
+        "p50_latency_s": 0.6929415149998022
+      }
+    },
+    "output_tokens_per_s": 926.9862603400654
+  },
+  {
+    "run": "heldout-67-8-target-target",
+    "matched_run": "heldout-67-8-target",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 20
+    },
+    "met": 20,
+    "seconds": 2.5643309510005565,
+    "goodput": 7.799305308933059,
+    "classes": {
+      "short": {
+        "arrivals": 13,
+        "met": 13,
+        "p50_ttft_s": 0.0167060229996423,
+        "p50_latency_s": 0.3452655050004978
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 5,
+        "p50_ttft_s": 0.01764872399962769,
+        "p50_latency_s": 0.362196916999892
+      },
+      "long": {
+        "arrivals": 2,
+        "met": 2,
+        "p50_ttft_s": 0.039307977000135,
+        "p50_latency_s": 0.6693367030002264
+      }
+    },
+    "output_tokens_per_s": 549.0710937488874
+  }
+]

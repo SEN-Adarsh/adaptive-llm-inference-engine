@@ -1,0 +1,86 @@
+{
+  "chunked": {
+    "arrivals": 24,
+    "outcomes": {
+      "complete": 24
+    },
+    "met": 2,
+    "seconds": 14.180033245999994,
+    "goodput": 0.14104339286822015,
+    "classes": {
+      "prefix": {
+        "arrivals": 7,
+        "met": 0,
+        "p50_ttft_s": 6.989822516999993,
+        "p50_latency_s": 8.833267531000047
+      },
+      "short": {
+        "arrivals": 16,
+        "met": 2,
+        "p50_ttft_s": 7.002471590000141,
+        "p50_latency_s": 8.845216242000106
+      },
+      "long": {
+        "arrivals": 1,
+        "met": 0
+      }
+    },
+    "output_tokens_per_s": 33.85041428837283
+  },
+  "long-prefill": {
+    "arrivals": 24,
+    "outcomes": {
+      "complete": 24
+    },
+    "met": 3,
+    "seconds": 11.625860112999817,
+    "goodput": 0.2580454238087259,
+    "classes": {
+      "prefix": {
+        "arrivals": 7,
+        "met": 1,
+        "p50_ttft_s": 5.3704290410000795,
+        "p50_latency_s": 7.205635585999971
+      },
+      "short": {
+        "arrivals": 16,
+        "met": 2,
+        "p50_ttft_s": 4.08296267899982,
+        "p50_latency_s": 5.891311086999849
+      },
+      "long": {
+        "arrivals": 1,
+        "met": 0
+      }
+    },
+    "output_tokens_per_s": 40.77117696177869
+  },
+  "private": {
+    "arrivals": 24,
+    "outcomes": {
+      "complete": 24
+    },
+    "met": 2,
+    "seconds": 14.492925806999892,
+    "goodput": 0.13799836048522557,
+    "classes": {
+      "prefix": {
+        "arrivals": 7,
+        "met": 0,
+        "p50_ttft_s": 7.415075820000084,
+        "p50_latency_s": 9.30964781800003
+      },
+      "short": {
+        "arrivals": 16,
+        "met": 2,
+        "p50_ttft_s": 6.945461296999838,
+        "p50_latency_s": 8.82960468799979
+      },
+      "long": {
+        "arrivals": 1,
+        "met": 0
+      }
+    },
+    "output_tokens_per_s": 33.11960651645414
+  }
+}

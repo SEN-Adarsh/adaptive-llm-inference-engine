@@ -1,0 +1,2180 @@
+[
+  {
+    "seed": 41,
+    "rate": 8.0,
+    "variant": "serial",
+    "folder": "heldout-41-8-serial",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 11,
+      "timeout": 9
+    },
+    "met": 1,
+    "seconds": 32.60861175308453,
+    "goodput": 0.030666745569302177,
+    "classes": {
+      "short": {
+        "arrivals": 12,
+        "met": 1,
+        "p50_ttft_s": 7.43336936500009,
+        "p50_latency_s": 9.560668789999909
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 5.434144739999965,
+        "p50_latency_s": 7.581679872999985
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 22.47499766099986,
+        "p50_latency_s": 22.413909502000024
+      }
+    },
+    "output_tokens_per_s": 25.51473231365941,
+    "oracle_mismatches": []
+  },
+  {
+    "seed": 41,
+    "rate": 8.0,
+    "variant": "target",
+    "folder": "heldout-41-8-target",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 11,
+      "timeout": 9
+    },
+    "met": 3,
+    "seconds": 32.60861175308453,
+    "goodput": 0.09200023670790654,
+    "classes": {
+      "short": {
+        "arrivals": 12,
+        "met": 3,
+        "p50_ttft_s": 6.061701091000032,
+        "p50_latency_s": 10.1148818449999
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 4.358878465000089,
+        "p50_latency_s": 7.031377155999962
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 16.947580422999863,
+        "p50_latency_s": 23.487400768000043
+      }
+    },
+    "output_tokens_per_s": 25.51473231365941,
+    "oracle_mismatches": [
+      "heldout-41-0",
+      "heldout-41-1",
+      "heldout-41-7",
+      "heldout-41-8"
+    ]
+  },
+  {
+    "seed": 41,
+    "rate": 8.0,
+    "variant": "k0",
+    "folder": "heldout-41-8-k0",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 11,
+      "timeout": 9
+    },
+    "met": 3,
+    "seconds": 32.60861175308453,
+    "goodput": 0.09200023670790654,
+    "classes": {
+      "short": {
+        "arrivals": 12,
+        "met": 3,
+        "p50_ttft_s": 6.121595254999875,
+        "p50_latency_s": 10.224868453
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 4.513350536999951,
+        "p50_latency_s": 7.16646462000017
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 16.940372230999856,
+        "p50_latency_s": 23.489372215000003
+      }
+    },
+    "output_tokens_per_s": 25.51473231365941,
+    "oracle_mismatches": [
+      "heldout-41-0",
+      "heldout-41-1",
+      "heldout-41-5",
+      "heldout-41-7",
+      "heldout-41-8"
+    ]
+  },
+  {
+    "seed": 41,
+    "rate": 8.0,
+    "variant": "k1",
+    "folder": "heldout-41-8-k1",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 9,
+      "timeout": 11
+    },
+    "met": 0,
+    "seconds": 32.60861175308453,
+    "goodput": 0.0,
+    "classes": {
+      "short": {
+        "arrivals": 12,
+        "met": 0,
+        "p50_ttft_s": 6.629582634000144,
+        "p50_latency_s": 15.538119986000083
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 2.414036225000018,
+        "p50_latency_s": 10.953540472999975
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 24.58111843300003
+      }
+    },
+    "output_tokens_per_s": 17.664045447918056,
+    "oracle_mismatches": [
+      "heldout-41-0",
+      "heldout-41-1",
+      "heldout-41-7",
+      "heldout-41-8"
+    ]
+  },
+  {
+    "seed": 41,
+    "rate": 8.0,
+    "variant": "k2",
+    "folder": "heldout-41-8-k2",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 9,
+      "timeout": 11
+    },
+    "met": 0,
+    "seconds": 32.60861175308453,
+    "goodput": 0.0,
+    "classes": {
+      "short": {
+        "arrivals": 12,
+        "met": 0,
+        "p50_ttft_s": 7.486045719000003,
+        "p50_latency_s": 16.124016140999856
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 2.8915967929999624,
+        "p50_latency_s": 10.715234018000046
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 24.69028062899997
+      }
+    },
+    "output_tokens_per_s": 17.664045447918056,
+    "oracle_mismatches": [
+      "heldout-41-8"
+    ]
+  },
+  {
+    "seed": 41,
+    "rate": 8.0,
+    "variant": "k4",
+    "folder": "heldout-41-8-k4",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 9,
+      "timeout": 11
+    },
+    "met": 0,
+    "seconds": 32.60861175308453,
+    "goodput": 0.0,
+    "classes": {
+      "short": {
+        "arrivals": 12,
+        "met": 0,
+        "p50_ttft_s": 9.61051013700012,
+        "p50_latency_s": 18.572387266000078
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 4.1064466319999156,
+        "p50_latency_s": 13.46743853099997
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 28.21782178600006
+      }
+    },
+    "output_tokens_per_s": 17.664045447918056,
+    "oracle_mismatches": [
+      "heldout-41-0",
+      "heldout-41-3",
+      "heldout-41-4",
+      "heldout-41-5",
+      "heldout-41-6",
+      "heldout-41-7"
+    ]
+  },
+  {
+    "seed": 41,
+    "rate": 8.0,
+    "variant": "adaptive-none",
+    "folder": "heldout-41-8-adaptive-none",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 11,
+      "timeout": 9
+    },
+    "met": 3,
+    "seconds": 32.60861175308453,
+    "goodput": 0.09200023670790654,
+    "classes": {
+      "short": {
+        "arrivals": 12,
+        "met": 3,
+        "p50_ttft_s": 6.107579888000146,
+        "p50_latency_s": 10.219101181999804
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 4.506548751999844,
+        "p50_latency_s": 7.151073535000023
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 17.023601527999972,
+        "p50_latency_s": 23.631773759999987
+      }
+    },
+    "output_tokens_per_s": 25.51473231365941,
+    "oracle_mismatches": [
+      "heldout-41-0",
+      "heldout-41-1",
+      "heldout-41-5",
+      "heldout-41-7",
+      "heldout-41-8"
+    ]
+  },
+  {
+    "seed": 41,
+    "rate": 8.0,
+    "variant": "adaptive-load",
+    "folder": "heldout-41-8-adaptive-load",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 11,
+      "timeout": 9
+    },
+    "met": 3,
+    "seconds": 32.60861175308453,
+    "goodput": 0.09200023670790654,
+    "classes": {
+      "short": {
+        "arrivals": 12,
+        "met": 3,
+        "p50_ttft_s": 6.148816929000077,
+        "p50_latency_s": 10.172862356999985
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 4.463848868000014,
+        "p50_latency_s": 7.101020078999909
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 17.01048498,
+        "p50_latency_s": 23.57046302799995
+      }
+    },
+    "output_tokens_per_s": 25.51473231365941,
+    "oracle_mismatches": [
+      "heldout-41-0",
+      "heldout-41-1",
+      "heldout-41-7",
+      "heldout-41-8"
+    ]
+  },
+  {
+    "seed": 41,
+    "rate": 8.0,
+    "variant": "adaptive-acceptance",
+    "folder": "heldout-41-8-adaptive-acceptance",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 11,
+      "timeout": 9
+    },
+    "met": 3,
+    "seconds": 32.60861175308453,
+    "goodput": 0.09200023670790654,
+    "classes": {
+      "short": {
+        "arrivals": 12,
+        "met": 3,
+        "p50_ttft_s": 5.967381033000038,
+        "p50_latency_s": 9.950325969999994
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 4.306052394000062,
+        "p50_latency_s": 6.903616668000041
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 16.764890798000124,
+        "p50_latency_s": 23.296804758000007
+      }
+    },
+    "output_tokens_per_s": 25.51473231365941,
+    "oracle_mismatches": [
+      "heldout-41-0",
+      "heldout-41-1",
+      "heldout-41-7",
+      "heldout-41-8"
+    ]
+  },
+  {
+    "seed": 41,
+    "rate": 15.0,
+    "variant": "serial",
+    "folder": "heldout-41-15-serial",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 11,
+      "timeout": 9
+    },
+    "met": 1,
+    "seconds": 31.391259601645086,
+    "goodput": 0.03185600108724513,
+    "classes": {
+      "short": {
+        "arrivals": 12,
+        "met": 1,
+        "p50_ttft_s": 7.925584757999786,
+        "p50_latency_s": 10.016072286999588
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 5.882480292999844,
+        "p50_latency_s": 7.988720391000243
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 23.022978700000294,
+        "p50_latency_s": 22.95918869299976
+      }
+    },
+    "output_tokens_per_s": 26.50419290458795,
+    "oracle_mismatches": []
+  },
+  {
+    "seed": 41,
+    "rate": 15.0,
+    "variant": "target",
+    "folder": "heldout-41-15-target",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 11,
+      "timeout": 9
+    },
+    "met": 3,
+    "seconds": 31.391259601645086,
+    "goodput": 0.0955680032617354,
+    "classes": {
+      "short": {
+        "arrivals": 12,
+        "met": 3,
+        "p50_ttft_s": 6.291858605000016,
+        "p50_latency_s": 11.275346131999868
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 5.424352623999766,
+        "p50_latency_s": 7.103799998999875
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 17.001835712999764,
+        "p50_latency_s": 24.161004647000027
+      }
+    },
+    "output_tokens_per_s": 26.50419290458795,
+    "oracle_mismatches": [
+      "heldout-41-0",
+      "heldout-41-1",
+      "heldout-41-7",
+      "heldout-41-8"
+    ]
+  },
+  {
+    "seed": 41,
+    "rate": 15.0,
+    "variant": "k0",
+    "folder": "heldout-41-15-k0",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 11,
+      "timeout": 9
+    },
+    "met": 3,
+    "seconds": 31.391259601645086,
+    "goodput": 0.0955680032617354,
+    "classes": {
+      "short": {
+        "arrivals": 12,
+        "met": 3,
+        "p50_ttft_s": 6.2840932980002435,
+        "p50_latency_s": 11.283240570000089
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 5.418123631000071,
+        "p50_latency_s": 7.08961084900011
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 17.0539066690003,
+        "p50_latency_s": 24.292039837000175
+      }
+    },
+    "output_tokens_per_s": 26.50419290458795,
+    "oracle_mismatches": [
+      "heldout-41-0",
+      "heldout-41-1",
+      "heldout-41-7",
+      "heldout-41-8"
+    ]
+  },
+  {
+    "seed": 41,
+    "rate": 15.0,
+    "variant": "k1",
+    "folder": "heldout-41-15-k1",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 9,
+      "timeout": 11
+    },
+    "met": 0,
+    "seconds": 31.391259601645086,
+    "goodput": 0.0,
+    "classes": {
+      "short": {
+        "arrivals": 12,
+        "met": 0,
+        "p50_ttft_s": 7.751199517999794,
+        "p50_latency_s": 16.610443497999768
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 2.4195096989997182,
+        "p50_latency_s": 10.998830046999956
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 25.236836510000103
+      }
+    },
+    "output_tokens_per_s": 18.349056626253194,
+    "oracle_mismatches": [
+      "heldout-41-0",
+      "heldout-41-7",
+      "heldout-41-8"
+    ]
+  },
+  {
+    "seed": 41,
+    "rate": 15.0,
+    "variant": "k2",
+    "folder": "heldout-41-15-k2",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 9,
+      "timeout": 11
+    },
+    "met": 0,
+    "seconds": 31.391259601645086,
+    "goodput": 0.0,
+    "classes": {
+      "short": {
+        "arrivals": 12,
+        "met": 0,
+        "p50_ttft_s": 8.308929822999744,
+        "p50_latency_s": 16.855455070000062
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 3.0601666950001345,
+        "p50_latency_s": 10.910828283000228
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 25.102574143999846
+      }
+    },
+    "output_tokens_per_s": 18.349056626253194,
+    "oracle_mismatches": [
+      "heldout-41-1",
+      "heldout-41-8"
+    ]
+  },
+  {
+    "seed": 41,
+    "rate": 15.0,
+    "variant": "k4",
+    "folder": "heldout-41-15-k4",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 9,
+      "timeout": 11
+    },
+    "met": 0,
+    "seconds": 31.391259601645086,
+    "goodput": 0.0,
+    "classes": {
+      "short": {
+        "arrivals": 12,
+        "met": 0,
+        "p50_ttft_s": 9.953481577000275,
+        "p50_latency_s": 19.111516601999938
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 4.033787274999668,
+        "p50_latency_s": 12.766190052999718
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 28.68638301699957
+      }
+    },
+    "output_tokens_per_s": 18.349056626253194,
+    "oracle_mismatches": [
+      "heldout-41-3",
+      "heldout-41-4",
+      "heldout-41-5",
+      "heldout-41-6",
+      "heldout-41-7",
+      "heldout-41-8"
+    ]
+  },
+  {
+    "seed": 41,
+    "rate": 15.0,
+    "variant": "adaptive-none",
+    "folder": "heldout-41-15-adaptive-none",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 11,
+      "timeout": 9
+    },
+    "met": 3,
+    "seconds": 31.391259601645086,
+    "goodput": 0.0955680032617354,
+    "classes": {
+      "short": {
+        "arrivals": 12,
+        "met": 3,
+        "p50_ttft_s": 6.251481889999923,
+        "p50_latency_s": 11.234731659999852
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 5.3892802250002205,
+        "p50_latency_s": 7.0569100039997466
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 17.000513859999955,
+        "p50_latency_s": 24.24373858700028
+      }
+    },
+    "output_tokens_per_s": 26.50419290458795,
+    "oracle_mismatches": [
+      "heldout-41-0",
+      "heldout-41-1",
+      "heldout-41-7",
+      "heldout-41-8"
+    ]
+  },
+  {
+    "seed": 41,
+    "rate": 15.0,
+    "variant": "adaptive-load",
+    "folder": "heldout-41-15-adaptive-load",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 11,
+      "timeout": 9
+    },
+    "met": 3,
+    "seconds": 31.391259601645086,
+    "goodput": 0.0955680032617354,
+    "classes": {
+      "short": {
+        "arrivals": 12,
+        "met": 3,
+        "p50_ttft_s": 6.285145802999978,
+        "p50_latency_s": 11.270904839000195
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 5.41598461500007,
+        "p50_latency_s": 7.092957171999842
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 16.99277212900006,
+        "p50_latency_s": 24.2029934520001
+      }
+    },
+    "output_tokens_per_s": 26.50419290458795,
+    "oracle_mismatches": [
+      "heldout-41-0",
+      "heldout-41-1",
+      "heldout-41-7",
+      "heldout-41-8"
+    ]
+  },
+  {
+    "seed": 41,
+    "rate": 15.0,
+    "variant": "adaptive-acceptance",
+    "folder": "heldout-41-15-adaptive-acceptance",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 11,
+      "timeout": 9
+    },
+    "met": 3,
+    "seconds": 31.391259601645086,
+    "goodput": 0.0955680032617354,
+    "classes": {
+      "short": {
+        "arrivals": 12,
+        "met": 3,
+        "p50_ttft_s": 6.200400542000352,
+        "p50_latency_s": 11.192027336999672
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 5.3471708120000585,
+        "p50_latency_s": 7.0010177270000895
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 16.870769595000183,
+        "p50_latency_s": 24.084471026999836
+      }
+    },
+    "output_tokens_per_s": 26.50419290458795,
+    "oracle_mismatches": [
+      "heldout-41-0",
+      "heldout-41-1",
+      "heldout-41-7",
+      "heldout-41-8"
+    ]
+  },
+  {
+    "seed": 53,
+    "rate": 8.0,
+    "variant": "serial",
+    "folder": "heldout-53-8-serial",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 11,
+      "timeout": 9
+    },
+    "met": 1,
+    "seconds": 32.686291652911144,
+    "goodput": 0.03059386517806271,
+    "classes": {
+      "prefix": {
+        "arrivals": 3,
+        "met": 1,
+        "p50_ttft_s": 0.04191720900007567,
+        "p50_latency_s": 2.1640675349999583
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 11.155365391000032,
+        "p50_latency_s": 15.435913993999748
+      },
+      "short": {
+        "arrivals": 14,
+        "met": 0,
+        "p50_ttft_s": 17.626213015999838,
+        "p50_latency_s": 17.598876305999966
+      }
+    },
+    "output_tokens_per_s": 27.412103199544188,
+    "oracle_mismatches": []
+  },
+  {
+    "seed": 53,
+    "rate": 8.0,
+    "variant": "target",
+    "folder": "heldout-53-8-target",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 14,
+      "timeout": 6
+    },
+    "met": 3,
+    "seconds": 32.686291652911144,
+    "goodput": 0.09178159553418812,
+    "classes": {
+      "prefix": {
+        "arrivals": 3,
+        "met": 2,
+        "p50_ttft_s": 0.46138874200005375,
+        "p50_latency_s": 7.120624869000039
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 11.549356992000412,
+        "p50_latency_s": 23.4998513620003
+      },
+      "short": {
+        "arrivals": 14,
+        "met": 1,
+        "p50_ttft_s": 16.727509593000377,
+        "p50_latency_s": 18.194334504999915
+      }
+    },
+    "output_tokens_per_s": 33.28612531373223,
+    "oracle_mismatches": [
+      "heldout-53-0",
+      "heldout-53-2",
+      "heldout-53-4",
+      "heldout-53-6",
+      "heldout-53-9"
+    ]
+  },
+  {
+    "seed": 53,
+    "rate": 8.0,
+    "variant": "k0",
+    "folder": "heldout-53-8-k0",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 14,
+      "timeout": 6
+    },
+    "met": 3,
+    "seconds": 32.686291652911144,
+    "goodput": 0.09178159553418812,
+    "classes": {
+      "prefix": {
+        "arrivals": 3,
+        "met": 2,
+        "p50_ttft_s": 0.45723032600017177,
+        "p50_latency_s": 6.918294460000197
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 11.376376494999931,
+        "p50_latency_s": 23.199902421999923
+      },
+      "short": {
+        "arrivals": 14,
+        "met": 1,
+        "p50_ttft_s": 16.386560005999854,
+        "p50_latency_s": 17.83140825800001
+      }
+    },
+    "output_tokens_per_s": 33.28612531373223,
+    "oracle_mismatches": [
+      "heldout-53-0",
+      "heldout-53-2",
+      "heldout-53-4",
+      "heldout-53-6",
+      "heldout-53-9"
+    ]
+  },
+  {
+    "seed": 53,
+    "rate": 8.0,
+    "variant": "k1",
+    "folder": "heldout-53-8-k1",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 8,
+      "timeout": 12
+    },
+    "met": 0,
+    "seconds": 32.686291652911144,
+    "goodput": 0.0,
+    "classes": {
+      "prefix": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 0.48111415999983365,
+        "p50_latency_s": 8.594458591000148
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 16.86612006999985
+      },
+      "short": {
+        "arrivals": 14,
+        "met": 0,
+        "p50_ttft_s": 18.361606527000276,
+        "p50_latency_s": 19.590213758000118
+      }
+    },
+    "output_tokens_per_s": 17.622066342564118,
+    "oracle_mismatches": [
+      "heldout-53-0",
+      "heldout-53-2",
+      "heldout-53-3",
+      "heldout-53-4"
+    ]
+  },
+  {
+    "seed": 53,
+    "rate": 8.0,
+    "variant": "k2",
+    "folder": "heldout-53-8-k2",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 9,
+      "timeout": 11
+    },
+    "met": 0,
+    "seconds": 32.686291652911144,
+    "goodput": 0.0,
+    "classes": {
+      "prefix": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 0.4269783960003224,
+        "p50_latency_s": 7.91470227300033
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 16.950227166999866,
+        "p50_latency_s": 26.357603699000265
+      },
+      "short": {
+        "arrivals": 14,
+        "met": 0,
+        "p50_ttft_s": 15.554391928000314,
+        "p50_latency_s": 20.424170298000263
+      }
+    },
+    "output_tokens_per_s": 21.538081085356147,
+    "oracle_mismatches": [
+      "heldout-53-0",
+      "heldout-53-2",
+      "heldout-53-3",
+      "heldout-53-7"
+    ]
+  },
+  {
+    "seed": 53,
+    "rate": 8.0,
+    "variant": "k4",
+    "folder": "heldout-53-8-k4",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 8,
+      "timeout": 12
+    },
+    "met": 0,
+    "seconds": 32.686291652911144,
+    "goodput": 0.0,
+    "classes": {
+      "prefix": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 0.692869723000058,
+        "p50_latency_s": 7.936831296000037
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 18.604498451999916,
+        "p50_latency_s": 27.529655495000043
+      },
+      "short": {
+        "arrivals": 14,
+        "met": 0,
+        "p50_ttft_s": 14.298918458000117,
+        "p50_latency_s": 12.65802166100002
+      }
+    },
+    "output_tokens_per_s": 19.580073713960132,
+    "oracle_mismatches": [
+      "heldout-53-0",
+      "heldout-53-2",
+      "heldout-53-3",
+      "heldout-53-6",
+      "heldout-53-7"
+    ]
+  },
+  {
+    "seed": 53,
+    "rate": 8.0,
+    "variant": "adaptive-none",
+    "folder": "heldout-53-8-adaptive-none",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 14,
+      "timeout": 6
+    },
+    "met": 3,
+    "seconds": 32.686291652911144,
+    "goodput": 0.09178159553418812,
+    "classes": {
+      "prefix": {
+        "arrivals": 3,
+        "met": 2,
+        "p50_ttft_s": 0.459186982999654,
+        "p50_latency_s": 7.06148468299989
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 11.669441047999953,
+        "p50_latency_s": 23.736091323999972
+      },
+      "short": {
+        "arrivals": 14,
+        "met": 1,
+        "p50_ttft_s": 16.8436602820002,
+        "p50_latency_s": 18.328577544999916
+      }
+    },
+    "output_tokens_per_s": 33.28612531373223,
+    "oracle_mismatches": [
+      "heldout-53-0",
+      "heldout-53-2",
+      "heldout-53-4",
+      "heldout-53-6",
+      "heldout-53-9"
+    ]
+  },
+  {
+    "seed": 53,
+    "rate": 8.0,
+    "variant": "adaptive-load",
+    "folder": "heldout-53-8-adaptive-load",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 14,
+      "timeout": 6
+    },
+    "met": 3,
+    "seconds": 32.686291652911144,
+    "goodput": 0.09178159553418812,
+    "classes": {
+      "prefix": {
+        "arrivals": 3,
+        "met": 2,
+        "p50_ttft_s": 0.4548706390000916,
+        "p50_latency_s": 7.042794192999736
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 11.58653388699986,
+        "p50_latency_s": 23.601101140000083
+      },
+      "short": {
+        "arrivals": 14,
+        "met": 1,
+        "p50_ttft_s": 16.68675176600027,
+        "p50_latency_s": 18.139264143999753
+      }
+    },
+    "output_tokens_per_s": 33.28612531373223,
+    "oracle_mismatches": [
+      "heldout-53-0",
+      "heldout-53-2",
+      "heldout-53-4",
+      "heldout-53-6",
+      "heldout-53-9"
+    ]
+  },
+  {
+    "seed": 53,
+    "rate": 8.0,
+    "variant": "adaptive-acceptance",
+    "folder": "heldout-53-8-adaptive-acceptance",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 14,
+      "timeout": 6
+    },
+    "met": 3,
+    "seconds": 32.686291652911144,
+    "goodput": 0.09178159553418812,
+    "classes": {
+      "prefix": {
+        "arrivals": 3,
+        "met": 2,
+        "p50_ttft_s": 0.44909885699962615,
+        "p50_latency_s": 7.04052009399993
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 11.425001367000277,
+        "p50_latency_s": 23.259715210000195
+      },
+      "short": {
+        "arrivals": 14,
+        "met": 1,
+        "p50_ttft_s": 16.58519416199988,
+        "p50_latency_s": 17.925059540999882
+      }
+    },
+    "output_tokens_per_s": 33.28612531373223,
+    "oracle_mismatches": [
+      "heldout-53-0",
+      "heldout-53-2",
+      "heldout-53-4",
+      "heldout-53-6",
+      "heldout-53-9"
+    ]
+  },
+  {
+    "seed": 53,
+    "rate": 15.0,
+    "variant": "serial",
+    "folder": "heldout-53-15-serial",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 11,
+      "timeout": 9
+    },
+    "met": 1,
+    "seconds": 31.43268888155261,
+    "goodput": 0.03181401386843763,
+    "classes": {
+      "prefix": {
+        "arrivals": 3,
+        "met": 1,
+        "p50_ttft_s": 0.04513616300027934,
+        "p50_latency_s": 2.295593768999879
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 12.178172924000137,
+        "p50_latency_s": 16.494975651999994
+      },
+      "short": {
+        "arrivals": 14,
+        "met": 0,
+        "p50_ttft_s": 18.697935467000207,
+        "p50_latency_s": 18.668169528999897
+      }
+    },
+    "output_tokens_per_s": 28.505356426120116,
+    "oracle_mismatches": []
+  },
+  {
+    "seed": 53,
+    "rate": 15.0,
+    "variant": "target",
+    "folder": "heldout-53-15-target",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 13,
+      "timeout": 7
+    },
+    "met": 3,
+    "seconds": 31.43268888155261,
+    "goodput": 0.09544204160531289,
+    "classes": {
+      "prefix": {
+        "arrivals": 3,
+        "met": 2,
+        "p50_ttft_s": 0.47207672700005787,
+        "p50_latency_s": 7.396052088000033
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 12.00757061100012,
+        "p50_latency_s": 18.26835033000043
+      },
+      "short": {
+        "arrivals": 14,
+        "met": 1,
+        "p50_ttft_s": 17.585233959000107,
+        "p50_latency_s": 19.45278691400017
+      }
+    },
+    "output_tokens_per_s": 30.541453313700124,
+    "oracle_mismatches": [
+      "heldout-53-0",
+      "heldout-53-2",
+      "heldout-53-4",
+      "heldout-53-6",
+      "heldout-53-9"
+    ]
+  },
+  {
+    "seed": 53,
+    "rate": 15.0,
+    "variant": "k0",
+    "folder": "heldout-53-15-k0",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 12,
+      "timeout": 8
+    },
+    "met": 3,
+    "seconds": 31.43268888155261,
+    "goodput": 0.09544204160531289,
+    "classes": {
+      "prefix": {
+        "arrivals": 3,
+        "met": 2,
+        "p50_ttft_s": 0.4815014569999221,
+        "p50_latency_s": 7.156390801000271
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 12.120311852000214,
+        "p50_latency_s": 18.505429507999906
+      },
+      "short": {
+        "arrivals": 14,
+        "met": 1,
+        "p50_ttft_s": 14.20956852099971,
+        "p50_latency_s": 19.72552645099995
+      }
+    },
+    "output_tokens_per_s": 28.505356426120116,
+    "oracle_mismatches": [
+      "heldout-53-0",
+      "heldout-53-2",
+      "heldout-53-4",
+      "heldout-53-6",
+      "heldout-53-9"
+    ]
+  },
+  {
+    "seed": 53,
+    "rate": 15.0,
+    "variant": "k1",
+    "folder": "heldout-53-15-k1",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 8,
+      "timeout": 12
+    },
+    "met": 0,
+    "seconds": 31.43268888155261,
+    "goodput": 0.0,
+    "classes": {
+      "prefix": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 0.45273558200005937,
+        "p50_latency_s": 8.964074419000099
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 17.170030905000203
+      },
+      "short": {
+        "arrivals": 14,
+        "met": 0,
+        "p50_ttft_s": 19.155131040000015,
+        "p50_latency_s": 19.862257206999857
+      }
+    },
+    "output_tokens_per_s": 18.324871988220075,
+    "oracle_mismatches": [
+      "heldout-53-0",
+      "heldout-53-2",
+      "heldout-53-3"
+    ]
+  },
+  {
+    "seed": 53,
+    "rate": 15.0,
+    "variant": "k2",
+    "folder": "heldout-53-15-k2",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 7,
+      "timeout": 13
+    },
+    "met": 0,
+    "seconds": 31.43268888155261,
+    "goodput": 0.0,
+    "classes": {
+      "prefix": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 0.5938713360001202,
+        "p50_latency_s": 8.340549404000285
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 17.49351453600002
+      },
+      "short": {
+        "arrivals": 14,
+        "met": 0,
+        "p50_ttft_s": 11.88497435599993,
+        "p50_latency_s": 16.096384524000314
+      }
+    },
+    "output_tokens_per_s": 16.288775100640066,
+    "oracle_mismatches": [
+      "heldout-53-0",
+      "heldout-53-2",
+      "heldout-53-3",
+      "heldout-53-4",
+      "heldout-53-7"
+    ]
+  },
+  {
+    "seed": 53,
+    "rate": 15.0,
+    "variant": "k4",
+    "folder": "heldout-53-15-k4",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 7,
+      "timeout": 13
+    },
+    "met": 0,
+    "seconds": 31.43268888155261,
+    "goodput": 0.0,
+    "classes": {
+      "prefix": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 0.5496247460000632,
+        "p50_latency_s": 8.885462345000178
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 20.158208594999905
+      },
+      "short": {
+        "arrivals": 14,
+        "met": 0,
+        "p50_ttft_s": 14.978327479999734,
+        "p50_latency_s": 16.64131590800025
+      }
+    },
+    "output_tokens_per_s": 16.288775100640066,
+    "oracle_mismatches": [
+      "heldout-53-0",
+      "heldout-53-2",
+      "heldout-53-3",
+      "heldout-53-6",
+      "heldout-53-7"
+    ]
+  },
+  {
+    "seed": 53,
+    "rate": 15.0,
+    "variant": "adaptive-none",
+    "folder": "heldout-53-15-adaptive-none",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 13,
+      "timeout": 7
+    },
+    "met": 3,
+    "seconds": 31.43268888155261,
+    "goodput": 0.09544204160531289,
+    "classes": {
+      "prefix": {
+        "arrivals": 3,
+        "met": 2,
+        "p50_ttft_s": 0.4701829819996419,
+        "p50_latency_s": 7.293943503999799
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 11.753299286000129,
+        "p50_latency_s": 18.028673251000328
+      },
+      "short": {
+        "arrivals": 14,
+        "met": 1,
+        "p50_ttft_s": 17.343608926999877,
+        "p50_latency_s": 19.207342491999952
+      }
+    },
+    "output_tokens_per_s": 30.541453313700124,
+    "oracle_mismatches": [
+      "heldout-53-0",
+      "heldout-53-2",
+      "heldout-53-4",
+      "heldout-53-6",
+      "heldout-53-9"
+    ]
+  },
+  {
+    "seed": 53,
+    "rate": 15.0,
+    "variant": "adaptive-load",
+    "folder": "heldout-53-15-adaptive-load",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 13,
+      "timeout": 7
+    },
+    "met": 3,
+    "seconds": 31.43268888155261,
+    "goodput": 0.09544204160531289,
+    "classes": {
+      "prefix": {
+        "arrivals": 3,
+        "met": 2,
+        "p50_ttft_s": 0.46945775099993625,
+        "p50_latency_s": 7.3494113890001245
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 11.947572753000259,
+        "p50_latency_s": 18.203519782999592
+      },
+      "short": {
+        "arrivals": 14,
+        "met": 1,
+        "p50_ttft_s": 17.518692524000016,
+        "p50_latency_s": 19.389653633000307
+      }
+    },
+    "output_tokens_per_s": 30.541453313700124,
+    "oracle_mismatches": [
+      "heldout-53-0",
+      "heldout-53-2",
+      "heldout-53-4",
+      "heldout-53-6",
+      "heldout-53-9"
+    ]
+  },
+  {
+    "seed": 53,
+    "rate": 15.0,
+    "variant": "adaptive-acceptance",
+    "folder": "heldout-53-15-adaptive-acceptance",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 13,
+      "timeout": 7
+    },
+    "met": 3,
+    "seconds": 31.43268888155261,
+    "goodput": 0.09544204160531289,
+    "classes": {
+      "prefix": {
+        "arrivals": 3,
+        "met": 2,
+        "p50_ttft_s": 0.4732955290000973,
+        "p50_latency_s": 7.379952199999934
+      },
+      "long": {
+        "arrivals": 3,
+        "met": 0,
+        "p50_ttft_s": 11.993467794000026,
+        "p50_latency_s": 18.330404476999774
+      },
+      "short": {
+        "arrivals": 14,
+        "met": 1,
+        "p50_ttft_s": 14.067050157000267,
+        "p50_latency_s": 19.589602292999643
+      }
+    },
+    "output_tokens_per_s": 30.541453313700124,
+    "oracle_mismatches": [
+      "heldout-53-0",
+      "heldout-53-2",
+      "heldout-53-4",
+      "heldout-53-6",
+      "heldout-53-9"
+    ]
+  },
+  {
+    "seed": 67,
+    "rate": 8.0,
+    "variant": "serial",
+    "folder": "heldout-67-8-serial",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 12,
+      "timeout": 8
+    },
+    "met": 1,
+    "seconds": 32.24206501810444,
+    "goodput": 0.031015383147403364,
+    "classes": {
+      "short": {
+        "arrivals": 13,
+        "met": 1,
+        "p50_ttft_s": 12.168918184999711,
+        "p50_latency_s": 14.28508405499997
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 18.62362548200008,
+        "p50_latency_s": 20.762747338999816
+      },
+      "long": {
+        "arrivals": 2,
+        "met": 0,
+        "p50_ttft_s": 6.28176045400005,
+        "p50_latency_s": 10.60624203999987
+      }
+    },
+    "output_tokens_per_s": 27.789783300073413,
+    "oracle_mismatches": []
+  },
+  {
+    "seed": 67,
+    "rate": 8.0,
+    "variant": "target",
+    "folder": "heldout-67-8-target",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 15,
+      "timeout": 5
+    },
+    "met": 2,
+    "seconds": 32.24206501810444,
+    "goodput": 0.06203076629480673,
+    "classes": {
+      "short": {
+        "arrivals": 13,
+        "met": 2,
+        "p50_ttft_s": 12.0167493189997,
+        "p50_latency_s": 13.211140282999622
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 12.228715489000024,
+        "p50_latency_s": 18.58055395500014
+      },
+      "long": {
+        "arrivals": 2,
+        "met": 0,
+        "p50_ttft_s": 5.272833693999928
+      }
+    },
+    "output_tokens_per_s": 31.759752342941045,
+    "oracle_mismatches": [
+      "heldout-67-2",
+      "heldout-67-4",
+      "heldout-67-7",
+      "heldout-67-8",
+      "heldout-67-11"
+    ]
+  },
+  {
+    "seed": 67,
+    "rate": 8.0,
+    "variant": "k0",
+    "folder": "heldout-67-8-k0",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 13,
+      "timeout": 7
+    },
+    "met": 2,
+    "seconds": 32.24206501810444,
+    "goodput": 0.06203076629480673,
+    "classes": {
+      "short": {
+        "arrivals": 13,
+        "met": 2,
+        "p50_ttft_s": 12.159229006999794,
+        "p50_latency_s": 13.343712018000133
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 12.369541117000153,
+        "p50_latency_s": 18.774185737000153
+      },
+      "long": {
+        "arrivals": 2,
+        "met": 0,
+        "p50_ttft_s": 5.2702048840001225
+      }
+    },
+    "output_tokens_per_s": 27.789783300073413,
+    "oracle_mismatches": [
+      "heldout-67-2",
+      "heldout-67-4",
+      "heldout-67-7",
+      "heldout-67-8",
+      "heldout-67-11"
+    ]
+  },
+  {
+    "seed": 67,
+    "rate": 8.0,
+    "variant": "k1",
+    "folder": "heldout-67-8-k1",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 10,
+      "timeout": 10
+    },
+    "met": 0,
+    "seconds": 32.24206501810444,
+    "goodput": 0.0,
+    "classes": {
+      "short": {
+        "arrivals": 13,
+        "met": 0,
+        "p50_ttft_s": 10.502062328999727,
+        "p50_latency_s": 17.784753949999867
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 18.529750307000086,
+        "p50_latency_s": 27.31445374399982
+      },
+      "long": {
+        "arrivals": 2,
+        "met": 0
+      }
+    },
+    "output_tokens_per_s": 21.83482973577197,
+    "oracle_mismatches": [
+      "heldout-67-2",
+      "heldout-67-7",
+      "heldout-67-8",
+      "heldout-67-9"
+    ]
+  },
+  {
+    "seed": 67,
+    "rate": 8.0,
+    "variant": "k2",
+    "folder": "heldout-67-8-k2",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 10,
+      "timeout": 10
+    },
+    "met": 0,
+    "seconds": 32.24206501810444,
+    "goodput": 0.0,
+    "classes": {
+      "short": {
+        "arrivals": 13,
+        "met": 0,
+        "p50_ttft_s": 10.224091889999727,
+        "p50_latency_s": 16.98503357899972
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 17.38807140100016,
+        "p50_latency_s": 24.979330307000055
+      },
+      "long": {
+        "arrivals": 2,
+        "met": 0
+      }
+    },
+    "output_tokens_per_s": 21.83482973577197,
+    "oracle_mismatches": [
+      "heldout-67-2",
+      "heldout-67-8",
+      "heldout-67-9"
+    ]
+  },
+  {
+    "seed": 67,
+    "rate": 8.0,
+    "variant": "k4",
+    "folder": "heldout-67-8-k4",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 10,
+      "timeout": 10
+    },
+    "met": 0,
+    "seconds": 32.24206501810444,
+    "goodput": 0.0,
+    "classes": {
+      "short": {
+        "arrivals": 13,
+        "met": 0,
+        "p50_ttft_s": 11.173076985999614,
+        "p50_latency_s": 18.43716801599976
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 19.111884938000003,
+        "p50_latency_s": 27.056343282999933
+      },
+      "long": {
+        "arrivals": 2,
+        "met": 0
+      }
+    },
+    "output_tokens_per_s": 21.83482973577197,
+    "oracle_mismatches": [
+      "heldout-67-2",
+      "heldout-67-4",
+      "heldout-67-5",
+      "heldout-67-7",
+      "heldout-67-8",
+      "heldout-67-9"
+    ]
+  },
+  {
+    "seed": 67,
+    "rate": 8.0,
+    "variant": "adaptive-none",
+    "folder": "heldout-67-8-adaptive-none",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 15,
+      "timeout": 5
+    },
+    "met": 2,
+    "seconds": 32.24206501810444,
+    "goodput": 0.06203076629480673,
+    "classes": {
+      "short": {
+        "arrivals": 13,
+        "met": 2,
+        "p50_ttft_s": 12.077157686000191,
+        "p50_latency_s": 13.241804940999828
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 12.285923841000113,
+        "p50_latency_s": 18.581885821000014
+      },
+      "long": {
+        "arrivals": 2,
+        "met": 0,
+        "p50_ttft_s": 5.263236283999959
+      }
+    },
+    "output_tokens_per_s": 31.759752342941045,
+    "oracle_mismatches": [
+      "heldout-67-2",
+      "heldout-67-4",
+      "heldout-67-7",
+      "heldout-67-8",
+      "heldout-67-11"
+    ]
+  },
+  {
+    "seed": 67,
+    "rate": 8.0,
+    "variant": "adaptive-load",
+    "folder": "heldout-67-8-adaptive-load",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 14,
+      "timeout": 6
+    },
+    "met": 0,
+    "seconds": 32.24206501810444,
+    "goodput": 0.0,
+    "classes": {
+      "short": {
+        "arrivals": 13,
+        "met": 0,
+        "p50_ttft_s": 12.141858587000115,
+        "p50_latency_s": 13.31098704599981
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 12.351185831999828,
+        "p50_latency_s": 18.703643461999945
+      },
+      "long": {
+        "arrivals": 2,
+        "met": 0,
+        "p50_ttft_s": 5.332512531999782
+      }
+    },
+    "output_tokens_per_s": 29.77476782150723,
+    "oracle_mismatches": [
+      "heldout-67-2",
+      "heldout-67-4",
+      "heldout-67-7",
+      "heldout-67-8",
+      "heldout-67-11"
+    ]
+  },
+  {
+    "seed": 67,
+    "rate": 8.0,
+    "variant": "adaptive-acceptance",
+    "folder": "heldout-67-8-adaptive-acceptance",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 15,
+      "timeout": 5
+    },
+    "met": 2,
+    "seconds": 32.24206501810444,
+    "goodput": 0.06203076629480673,
+    "classes": {
+      "short": {
+        "arrivals": 13,
+        "met": 2,
+        "p50_ttft_s": 12.112444221999795,
+        "p50_latency_s": 13.269966618000126
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 12.318268139000338,
+        "p50_latency_s": 18.641772523000327
+      },
+      "long": {
+        "arrivals": 2,
+        "met": 0,
+        "p50_ttft_s": 5.273727203999897
+      }
+    },
+    "output_tokens_per_s": 31.759752342941045,
+    "oracle_mismatches": [
+      "heldout-67-2",
+      "heldout-67-4",
+      "heldout-67-7",
+      "heldout-67-8",
+      "heldout-67-11"
+    ]
+  },
+  {
+    "seed": 67,
+    "rate": 15.0,
+    "variant": "serial",
+    "folder": "heldout-67-15-serial",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 12,
+      "timeout": 8
+    },
+    "met": 1,
+    "seconds": 31.1957680096557,
+    "goodput": 0.03205563009990587,
+    "classes": {
+      "short": {
+        "arrivals": 13,
+        "met": 1,
+        "p50_ttft_s": 12.428564852999898,
+        "p50_latency_s": 14.531449704999886
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 18.780202417000055,
+        "p50_latency_s": 20.87357195200002
+      },
+      "long": {
+        "arrivals": 2,
+        "met": 0,
+        "p50_ttft_s": 6.3417660489999435,
+        "p50_latency_s": 10.596044527999766
+      }
+    },
+    "output_tokens_per_s": 28.72184456951566,
+    "oracle_mismatches": []
+  },
+  {
+    "seed": 67,
+    "rate": 15.0,
+    "variant": "target",
+    "folder": "heldout-67-15-target",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 13,
+      "timeout": 7
+    },
+    "met": 2,
+    "seconds": 31.1957680096557,
+    "goodput": 0.06411126019981174,
+    "classes": {
+      "short": {
+        "arrivals": 13,
+        "met": 2,
+        "p50_ttft_s": 12.807171198000106,
+        "p50_latency_s": 13.693421564000346
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 12.931825602000117,
+        "p50_latency_s": 19.300445536000097
+      },
+      "long": {
+        "arrivals": 2,
+        "met": 0,
+        "p50_ttft_s": 5.346102717000122
+      }
+    },
+    "output_tokens_per_s": 28.72184456951566,
+    "oracle_mismatches": [
+      "heldout-67-2",
+      "heldout-67-4",
+      "heldout-67-7",
+      "heldout-67-8",
+      "heldout-67-11"
+    ]
+  },
+  {
+    "seed": 67,
+    "rate": 15.0,
+    "variant": "k0",
+    "folder": "heldout-67-15-k0",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 13,
+      "timeout": 7
+    },
+    "met": 2,
+    "seconds": 31.1957680096557,
+    "goodput": 0.06411126019981174,
+    "classes": {
+      "short": {
+        "arrivals": 13,
+        "met": 2,
+        "p50_ttft_s": 12.74474484800021,
+        "p50_latency_s": 13.627962301000025
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 12.869914264000272,
+        "p50_latency_s": 19.28361381800005
+      },
+      "long": {
+        "arrivals": 2,
+        "met": 0,
+        "p50_ttft_s": 5.269620188999852
+      }
+    },
+    "output_tokens_per_s": 28.72184456951566,
+    "oracle_mismatches": [
+      "heldout-67-2",
+      "heldout-67-4",
+      "heldout-67-7",
+      "heldout-67-8",
+      "heldout-67-11"
+    ]
+  },
+  {
+    "seed": 67,
+    "rate": 15.0,
+    "variant": "k1",
+    "folder": "heldout-67-15-k1",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 10,
+      "timeout": 10
+    },
+    "met": 0,
+    "seconds": 31.1957680096557,
+    "goodput": 0.0,
+    "classes": {
+      "short": {
+        "arrivals": 13,
+        "met": 0,
+        "p50_ttft_s": 10.98752213600028,
+        "p50_latency_s": 18.245115526000063
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 19.017834608000157,
+        "p50_latency_s": 27.789397649999955
+      },
+      "long": {
+        "arrivals": 2,
+        "met": 0
+      }
+    },
+    "output_tokens_per_s": 22.567163590333735,
+    "oracle_mismatches": [
+      "heldout-67-2",
+      "heldout-67-7",
+      "heldout-67-8",
+      "heldout-67-9"
+    ]
+  },
+  {
+    "seed": 67,
+    "rate": 15.0,
+    "variant": "k2",
+    "folder": "heldout-67-15-k2",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 10,
+      "timeout": 10
+    },
+    "met": 0,
+    "seconds": 31.1957680096557,
+    "goodput": 0.0,
+    "classes": {
+      "short": {
+        "arrivals": 13,
+        "met": 0,
+        "p50_ttft_s": 10.185835165999833,
+        "p50_latency_s": 16.813387222000074
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 17.995472386000074,
+        "p50_latency_s": 25.499910206000095
+      },
+      "long": {
+        "arrivals": 2,
+        "met": 0
+      }
+    },
+    "output_tokens_per_s": 22.567163590333735,
+    "oracle_mismatches": [
+      "heldout-67-1",
+      "heldout-67-2",
+      "heldout-67-8",
+      "heldout-67-9"
+    ]
+  },
+  {
+    "seed": 67,
+    "rate": 15.0,
+    "variant": "k4",
+    "folder": "heldout-67-15-k4",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 10,
+      "timeout": 10
+    },
+    "met": 0,
+    "seconds": 31.1957680096557,
+    "goodput": 0.0,
+    "classes": {
+      "short": {
+        "arrivals": 13,
+        "met": 0,
+        "p50_ttft_s": 9.05901764400005,
+        "p50_latency_s": 18.834934125000018
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 19.348948108999593,
+        "p50_latency_s": 26.79467446999979
+      },
+      "long": {
+        "arrivals": 2,
+        "met": 0
+      }
+    },
+    "output_tokens_per_s": 22.567163590333735,
+    "oracle_mismatches": [
+      "heldout-67-1",
+      "heldout-67-2",
+      "heldout-67-4",
+      "heldout-67-5",
+      "heldout-67-7",
+      "heldout-67-8",
+      "heldout-67-9"
+    ]
+  },
+  {
+    "seed": 67,
+    "rate": 15.0,
+    "variant": "adaptive-none",
+    "folder": "heldout-67-15-adaptive-none",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 13,
+      "timeout": 7
+    },
+    "met": 2,
+    "seconds": 31.1957680096557,
+    "goodput": 0.06411126019981174,
+    "classes": {
+      "short": {
+        "arrivals": 13,
+        "met": 2,
+        "p50_ttft_s": 12.65005770200014,
+        "p50_latency_s": 13.522911755999758
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 12.772149822000301,
+        "p50_latency_s": 19.08846071700009
+      },
+      "long": {
+        "arrivals": 2,
+        "met": 0,
+        "p50_ttft_s": 5.255507011999725
+      }
+    },
+    "output_tokens_per_s": 28.72184456951566,
+    "oracle_mismatches": [
+      "heldout-67-2",
+      "heldout-67-4",
+      "heldout-67-7",
+      "heldout-67-8",
+      "heldout-67-11"
+    ]
+  },
+  {
+    "seed": 67,
+    "rate": 15.0,
+    "variant": "adaptive-load",
+    "folder": "heldout-67-15-adaptive-load",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 13,
+      "timeout": 7
+    },
+    "met": 2,
+    "seconds": 31.1957680096557,
+    "goodput": 0.06411126019981174,
+    "classes": {
+      "short": {
+        "arrivals": 13,
+        "met": 2,
+        "p50_ttft_s": 12.878468655000233,
+        "p50_latency_s": 13.760766151999633
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 13.00535057099978,
+        "p50_latency_s": 19.466119171999708
+      },
+      "long": {
+        "arrivals": 2,
+        "met": 0,
+        "p50_ttft_s": 5.373456859999806
+      }
+    },
+    "output_tokens_per_s": 28.72184456951566,
+    "oracle_mismatches": [
+      "heldout-67-2",
+      "heldout-67-4",
+      "heldout-67-7",
+      "heldout-67-8",
+      "heldout-67-11"
+    ]
+  },
+  {
+    "seed": 67,
+    "rate": 15.0,
+    "variant": "adaptive-acceptance",
+    "folder": "heldout-67-15-adaptive-acceptance",
+    "arrivals": 20,
+    "outcomes": {
+      "complete": 13,
+      "timeout": 7
+    },
+    "met": 2,
+    "seconds": 31.1957680096557,
+    "goodput": 0.06411126019981174,
+    "classes": {
+      "short": {
+        "arrivals": 13,
+        "met": 2,
+        "p50_ttft_s": 13.007252094999785,
+        "p50_latency_s": 13.899586215
+      },
+      "prefix": {
+        "arrivals": 5,
+        "met": 0,
+        "p50_ttft_s": 13.13345147200016,
+        "p50_latency_s": 19.63678575799986
+      },
+      "long": {
+        "arrivals": 2,
+        "met": 0,
+        "p50_ttft_s": 5.357372430999931
+      }
+    },
+    "output_tokens_per_s": 28.72184456951566,
+    "oracle_mismatches": [
+      "heldout-67-2",
+      "heldout-67-4",
+      "heldout-67-7",
+      "heldout-67-8",
+      "heldout-67-11"
+    ]
+  }
+]

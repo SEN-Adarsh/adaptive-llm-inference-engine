@@ -21,6 +21,14 @@ class TinyTokenizer:
         return "".join(chr(i + 30) for i in ids if 2 <= i < 97)
 
 
+def rope_base(config):
+    """Read RoPE base across Transformers config schema versions."""
+    theta = getattr(config, "rope_theta", None)
+    if theta is not None:
+        return theta
+    return getattr(config, "rope_parameters", {}).get("rope_theta", 10000.0)
+
+
 def load(role="target", real=False, device="cpu"):
     if real:
         name, revision = MODELS[role]
@@ -79,7 +87,8 @@ class Runner:
         self.device = model.device
         self.config = c = model.config
         self.dim = c.hidden_size // c.num_attention_heads
-        self.freq = 1 / (c.rope_theta ** (torch.arange(0, self.dim, 2, device=self.device).float() / self.dim))
+        rope_theta = rope_base(c)
+        self.freq = 1 / (rope_theta ** (torch.arange(0, self.dim, 2, device=self.device).float() / self.dim))
         self.valid_vocab = len(tokenizer) if hasattr(tokenizer, "__len__") else c.vocab_size
         eos = model.generation_config.eos_token_id
         self.stop = set(eos if isinstance(eos, list) else [eos])

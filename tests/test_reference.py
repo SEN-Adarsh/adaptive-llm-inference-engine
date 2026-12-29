@@ -1,9 +1,16 @@
 import pytest
 import torch
+from types import SimpleNamespace
 
-from adaptive_engine.model import Contiguous, load, serial
+from adaptive_engine.model import Contiguous, load, rope_base, serial
 
 torch.set_num_threads(1)
+
+
+def test_rope_config_compatibility():
+    assert rope_base(SimpleNamespace(rope_theta=500_000.0)) == 500_000.0
+    assert rope_base(SimpleNamespace(rope_parameters={"rope_theta": 1_000_000.0})) == 1_000_000.0
+    assert rope_base(SimpleNamespace()) == 10_000.0
 
 
 @pytest.mark.parametrize("length", [1, 15, 16, 17, 33])

@@ -1,0 +1,86 @@
+{
+  "config": {
+    "out": "runs/gpu_matrix",
+    "real": true,
+    "kernel": false,
+    "blocks": 256,
+    "target_blocks": null,
+    "context": 2048,
+    "active": 4,
+    "count": 20,
+    "rate": 15,
+    "loads": [
+      8.0,
+      15.0
+    ],
+    "seeds": [
+      41,
+      53,
+      67
+    ],
+    "ttft": 0.5,
+    "gap": 0.15,
+    "drain": 30,
+    "versions": {
+      "torch": "2.7.1",
+      "transformers": "4.53.3",
+      "httpx": "0.28.1"
+    },
+    "models": {
+      "target": [
+        "Qwen/Qwen2.5-1.5B-Instruct",
+        "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+      ],
+      "draft": [
+        "Qwen/Qwen2.5-0.5B-Instruct",
+        "7ae557604adf67be50417f59c2c2f167def9a775"
+      ]
+    },
+    "source_sha256": "2c602858b70163dc5ff7bf5b1ab8346fd5789202d549f57ebd66f56d9b18b4ab",
+    "device": "NVIDIA A100-SXM4-40GB",
+    "dtype": "bfloat16",
+    "cuda_runtime": "12.6",
+    "driver": "580.82.07",
+    "commit": null,
+    "dirty": null,
+    "server": [
+      "/content/inference-298e518/.venv/bin/python",
+      "-m",
+      "adaptive_engine.server",
+      "--port",
+      "59421",
+      "--log",
+      "runs/gpu_matrix/heldout-67-15-serial/scheduler.jsonl",
+      "--active",
+      "4",
+      "--blocks",
+      "256",
+      "--context",
+      "2048",
+      "--real",
+      "--device",
+      "cuda",
+      "--oracle"
+    ],
+    "warmup": "Warmup., 2 tokens"
+  },
+  "origin": 1798557079.449652,
+  "python": "3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "command": [
+    "/content/inference-298e518/bench/experiment.py",
+    "--out",
+    "runs/gpu_matrix",
+    "--real",
+    "--loads",
+    "8",
+    "15",
+    "--seeds",
+    "41",
+    "53",
+    "67",
+    "--count",
+    "20"
+  ],
+  "trace_sha256": "0bb0bc9434527907a2527d98985f846dc32375aa300c37c59d662eee288465c9"
+}

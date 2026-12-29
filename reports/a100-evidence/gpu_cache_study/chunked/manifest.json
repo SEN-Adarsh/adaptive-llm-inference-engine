@@ -1,0 +1,41 @@
+{
+  "config": {
+    "real": true,
+    "ttft": 0.5,
+    "gap": 0.15,
+    "drain": 30,
+    "server": [
+      "/content/inference-298e518/.venv/bin/python",
+      "-m",
+      "adaptive_engine.server",
+      "--port",
+      "56985",
+      "--log",
+      "runs/gpu_cache_study/chunked/scheduler.jsonl",
+      "--context",
+      "4096",
+      "--blocks",
+      "512",
+      "--active",
+      "4",
+      "--real",
+      "--device",
+      "cuda",
+      "--budget",
+      "128",
+      "--chunk",
+      "32"
+    ],
+    "warmup": "Warmup., 2 tokens"
+  },
+  "origin": 1798554894.312061,
+  "python": "3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "command": [
+    "/content/inference-298e518/bench/cache_study.py",
+    "--out",
+    "runs/gpu_cache_study",
+    "--real"
+  ],
+  "trace_sha256": "c425dc0da1d935db73cacb3ce2af9f0cbc68b7dbe4547c8187e388601d7782fb"
+}

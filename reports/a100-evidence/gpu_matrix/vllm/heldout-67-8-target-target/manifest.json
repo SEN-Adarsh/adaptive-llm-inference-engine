@@ -1,0 +1,91 @@
+{
+  "config": {
+    "out": "runs/gpu_matrix",
+    "real": true,
+    "kernel": false,
+    "blocks": 256,
+    "target_blocks": null,
+    "context": 2048,
+    "active": 4,
+    "count": 20,
+    "rate": 15,
+    "loads": [
+      8.0,
+      15.0
+    ],
+    "seeds": [
+      41,
+      53,
+      67
+    ],
+    "ttft": 0.5,
+    "gap": 0.15,
+    "drain": 30,
+    "versions": {
+      "torch": "2.7.1",
+      "transformers": "4.53.3",
+      "httpx": "0.28.1"
+    },
+    "models": {
+      "target": [
+        "Qwen/Qwen2.5-1.5B-Instruct",
+        "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+      ],
+      "draft": [
+        "Qwen/Qwen2.5-0.5B-Instruct",
+        "7ae557604adf67be50417f59c2c2f167def9a775"
+      ]
+    },
+    "source_sha256": "2c602858b70163dc5ff7bf5b1ab8346fd5789202d549f57ebd66f56d9b18b4ab",
+    "device": "NVIDIA A100-SXM4-40GB",
+    "dtype": "bfloat16",
+    "cuda_runtime": "12.6",
+    "driver": "580.82.07",
+    "commit": null,
+    "dirty": null,
+    "vllm_version": "INFO 12-29 15:30:58 [scheduler.py:216] Chunked prefill is enabled with max_num_batched_tokens=2048.\n0.11.2",
+    "memory": 0.85,
+    "server": [
+      "/content/inference-298e518/.vllm/bin/vllm",
+      "serve",
+      "Qwen/Qwen2.5-1.5B-Instruct",
+      "--revision",
+      "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "--tokenizer-revision",
+      "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "--served-model-name",
+      "qwen",
+      "--dtype",
+      "bfloat16",
+      "--max-model-len",
+      "2048",
+      "--generation-config",
+      "vllm",
+      "--override-generation-config",
+      "{\"eos_token_id\": [151645, 151643]}",
+      "--enable-prefix-caching",
+      "--gpu-memory-utilization",
+      "0.85",
+      "--max-num-seqs",
+      "32",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "42271"
+    ]
+  },
+  "origin": 1798558598.2699625,
+  "python": "3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "command": [
+    "/content/inference-298e518/bench/vllm_compare.py",
+    "runs/gpu_matrix",
+    "--binary",
+    "/content/inference-298e518/.vllm/bin/vllm",
+    "--dtype",
+    "bfloat16",
+    "--memory",
+    ".85"
+  ],
+  "trace_sha256": "42480285bbd1174a5fdb101b880c3a6db487fff07e578e0bd20baad2a1ae4635"
+}

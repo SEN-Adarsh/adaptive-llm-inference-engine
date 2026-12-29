@@ -6,7 +6,7 @@ Run completed in Google Colab on an NVIDIA A100-SXM4-40GB, with PyTorch 2.7.1+cu
 
 - Paired model and context/KV stress preflight peaked at about 4.86 GB allocated at context 4096 and batch 4, leaving about 33 GB free on the 40 GB device.
 - GPU validation covered 12 real-prompt comparisons across target-only and K=0, 1, 2, 4. Those fixtures had no output-token flips against the Transformers oracle.
-- A broader synthetic sequence parity sweep still exposed near-tie argmax differences. In a held-out replay, the first investigated output divergence occurred where the cached Transformers logits had two top candidates tied at 25.25 in BF16. This is documented numerical ambiguity; it does not establish universal token parity.
+- A broader synthetic sequence parity sweep still exposed near-tie argmax differences. Across the held-out target-only matrix, 30 of 60 completed requests differed in token IDs from the cached Transformers oracle. The first divergence was at token 0–62 (median position 11). One investigated divergence had two top cached-Transformers candidates tied at 25.25 in BF16. The saved run records do not prove that every divergence is tie-only, so exact greedy parity is an open release limitation.
 - Triton kernel microbench passed 72 cases. Maximum absolute difference was 0.015625; speedup versus gather ranged from 1.126x to 10.269x (median 8.639x).
 - The end-to-end PyTorch profiler completed on the A100. Its largest CUDA operator totals included matrix multiply (69.2 ms), elementwise multiply (35.2 ms), attention (30.6 ms), and indexed cache writes (28.1 ms). The trace is retained in the connected Colab session at `runs/gpu_profile/trace.json`.
 
@@ -36,6 +36,14 @@ Tuned target-only vLLM 0.11.2 ran with `max_num_seqs=32` and `gpu_memory_utiliza
 
 ## Artifacts and limits
 
-The connected Colab project at `/content/inference-298e518/runs/gpu_matrix` contains raw run manifests, arrival traces, request and scheduler JSONL, `results.json`, frozen policy settings, generated goodput and latency figures, and a synchronized timeline for an adaptive run. The controller transition demo completed with decode ticks at K=0 and K=2. The notebook batch process required `MPLBACKEND=Agg` to generate figures.
+The checked-in evidence archive [`a100-evidence.tar.gz`](a100-evidence.tar.gz) contains raw run manifests, arrival traces, request and scheduler JSONL, `results.json`, frozen policy settings, goodput and latency figures, validation outputs, kernel results, cache study, and a synchronized timeline. The same evidence is expanded under [`a100-evidence`](a100-evidence/). The controller transition demo completed with decode ticks at K=0 and K=2. The notebook batch process required `MPLBACKEND=Agg` to generate figures.
 
-The main limitation is numerical: a small number of longer outputs differ from the cached Transformers oracle at extremely close or tied BF16 logits. Therefore the goodput figures should be read alongside the recorded mismatch data, and the current real-model validation gate is not a proof of exact greedy token identity on every prompt. The K>0 policy’s poor deadline performance is clear on the selected traces; more trace classes and longer held-out runs are needed before making broad performance claims.
+The main limitation is numerical: the target-only path differs from the cached Transformers oracle on half of the held-out requests, and the exact-match cause has not been established for every divergence. The goodput figures should be read alongside those mismatch records. K>0 missed deadlines on the selected traces; more trace classes and longer held-out runs are needed before making broad performance claims. This release is reproducible as a research result, but the real-model exact-parity gate remains open.
+
+## Figures
+
+![A100 deadline goodput](a100-evidence/gpu_matrix/goodput.png)
+
+![A100 completed request latency](a100-evidence/gpu_matrix/class-latency.png)
+
+![Controller and client-visible latency timeline](a100-evidence/controller_demo/replay/timeline.png)

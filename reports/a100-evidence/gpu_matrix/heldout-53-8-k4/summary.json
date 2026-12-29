@@ -1,0 +1,31 @@
+{
+  "arrivals": 20,
+  "outcomes": {
+    "complete": 8,
+    "timeout": 12
+  },
+  "met": 0,
+  "seconds": 32.686291652911144,
+  "goodput": 0.0,
+  "classes": {
+    "prefix": {
+      "arrivals": 3,
+      "met": 0,
+      "p50_ttft_s": 0.692869723000058,
+      "p50_latency_s": 7.936831296000037
+    },
+    "long": {
+      "arrivals": 3,
+      "met": 0,
+      "p50_ttft_s": 18.604498451999916,
+      "p50_latency_s": 27.529655495000043
+    },
+    "short": {
+      "arrivals": 14,
+      "met": 0,
+      "p50_ttft_s": 14.298918458000117,
+      "p50_latency_s": 12.65802166100002
+    }
+  },
+  "output_tokens_per_s": 19.580073713960132
+}
