@@ -28,4 +28,6 @@ Run a short replay in another terminal:
 
 On Linux with a CUDA-enabled PyTorch and Triton environment, run preflight and serve the real target with `--real --device cuda`. See `bench/experiment.py` and `bench/vllm_compare.py` for the paired benchmark workflow. Reports must identify the actual device and model revisions.
 
+See [A100 validation results](reports/a100-validation.md) for the completed GPU study, including parity limits, kernel and cache measurements, held-out policy goodput, and the tuned vLLM comparison.
+
 The target and draft tokenizer revisions are pinned in `adaptive_engine/model.py`. CPU dependency pins are in `requirements.txt` and `requirements-windows.lock`.
